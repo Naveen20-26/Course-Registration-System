@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <script type="text/javascript" src="myscript.js"></script>
+
+   <style>
+      td{
+         background-color: aliceblue;
+         padding: 50px;
+      }
+
+      body{
+         padding: 100px;
+      }
+   </style>
+</head>
+<body>
+   <table border="2" align="center" style="background-color: black;">
+    <tr align="center" style="background-color: lightblue;" >
+        <th width="100">Name</th>
+        <th width="100">Email</th>
+        <th width="100">Course Name</th>
+    </tr>
+      <tbody align="ceter" id="enrolledtable"></tbody><!-- Table body where rows will be inserted-->
+   </table>
+
+   <script type="text/javascript">
+       window.onload = function(){
+         showEnrolledStudents();
+       }
+   </script>
+</body>
+</html>
